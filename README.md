@@ -1,5 +1,7 @@
 # AI Tools You Can Actually Use
 
+![AI Tools You Can Actually Use ebook cover](cover.webp)
+
 ## The Beginner Playbook by Daily Upgrade AI
 
 You do not need 50 AI tools. You need a few good ones, and a simple way to use them every day.
@@ -23,6 +25,8 @@ This practical ebook shows beginners how to use AI for writing, research, learni
 Beginners, students, creators, and busy professionals who want practical AI skills without technical jargon.
 
 ### Get the ebook
+
+Read the free sample chapter first: [Free sample chapter](free-sample-chapter.md)
 
 The full ebook is coming soon. Join the Daily Upgrade AI newsletter to hear when it launches: https://thedailyupgradeai.substack.com/
 
